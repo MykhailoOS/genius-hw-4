@@ -111,7 +111,7 @@
     &_text {
       position: absolute;
       left: 50%;
-      bottom: 24px;
+      bottom: 0;
       transform: translateX(-50%);
       font-size: var(--font-size-large);
       color: var(--white);

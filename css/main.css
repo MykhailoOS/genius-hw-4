@@ -594,6 +594,12 @@ body.is-scroll-disabled {
     gap: 56px;
   }
 }
+@media screen and (min-width: 1024px) {
+  .advantages_cards {
+    padding: 0 90px;
+    gap: 56px;
+  }
+}
 .advantages_card {
   display: flex;
   flex-wrap: wrap;
@@ -608,6 +614,11 @@ body.is-scroll-disabled {
 @media screen and (min-width: 768px) {
   .advantages_card {
     flex-basis: calc((100% - 156px) / 3);
+  }
+}
+@media screen and (min-width: 1024px) {
+  .advantages_card {
+    flex-basis: calc((100% - 112px) / 3);
   }
 }
 .advantages_card .icon {
@@ -742,7 +753,7 @@ body.is-scroll-disabled {
 .procedures_card_text {
   position: absolute;
   left: 50%;
-  bottom: 24px;
+  bottom: 0;
   transform: translateX(-50%);
   font-size: var(--font-size-large);
   color: var(--white);

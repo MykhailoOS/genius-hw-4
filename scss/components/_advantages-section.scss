@@ -27,6 +27,11 @@
     @media screen and (max-width: $bp-tablet) {
       gap: 56px;
     }
+
+    @media screen and (min-width: $bp-desktop) {
+      padding: 0 90px;
+      gap: 56px;
+    }
   }
 
   &_card {
@@ -42,6 +47,10 @@
 
     @media screen and (min-width: $bp-tablet) {
       flex-basis: calc((100% - 156px) / 3);
+    }
+
+    @media screen and (min-width: $bp-desktop) {
+      flex-basis: calc((100% - 112px) / 3);
     }
 
     .icon {
