@@ -1,0 +1,94 @@
+.about {
+  &_section {
+    padding: 80px 0 40px;
+    background-image: url("../images/beauty_zone_preview_mob.jpg");
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    @media screen and (min-width: 768px) {
+      margin-top: -96px;
+      padding-top: 212px;
+      padding-bottom: 0;
+      background-image: url("../images/beauty_zone_preview.jpg");
+      background-position: center;
+      background-size: 100%;
+      min-height: auto;
+      justify-content: flex-start;
+    }
+  }
+
+  &_group {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 24px;
+    margin-left: 0;
+    align-items: center;
+    width: 100%;
+    padding: 0 24px;
+
+    @media screen and (min-width: 768px) {
+      gap: 40px;
+      margin-left: 100px;
+      align-items: flex-start;
+      padding: 0;
+    }
+  }
+
+  &_info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+
+    @media screen and (min-width: 768px) {
+      align-items: flex-start;
+    }
+
+    @media screen and (min-width: $bp-desktop) {
+      gap: 14px;
+    }
+  }
+
+  &_title {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    width: 100%;
+
+    h2 {
+      font-size: clamp(32px, 8vw, var(--font-size-h2));
+    }
+
+    @media screen and (min-width: 768px) {
+      gap: 16px;
+      text-align: left;
+      
+      h2 {
+        font-size: var(--font-size-h2);
+      }
+    }
+  }
+
+  &_text {
+    &_small {
+      width: 100%;
+      max-width: 186px;
+      margin-top: 0;
+      color: var(--dark-gray);
+      font-size: var(--font-size-tiny);
+      line-height: 1.5;
+      text-align: center;
+
+      @media screen and (min-width: 768px) {
+        max-width: 248px;
+      }
+    }
+  }
+}

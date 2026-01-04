@@ -1,0 +1,38 @@
+:root {
+  --background: #fff;
+  --white: #fff;
+  --primary-color: #2b7fff;
+  --dark-blue: #011c44;
+  --blue: #011f4a;
+  --dark-gray: #4a4a4a;
+  --gray: #747272;
+  --yellow: #ffd02b;
+
+  --play: Play, sans-serif;
+  --roboto: Roboto, sans-serif;
+
+  --font-size-base: 22px;
+  --font-size-hero: 54px;
+  --font-size-h2: 32px;
+  --font-size-large: 22px;
+  --font-size-medium: 18px;
+  --font-size-regular: 16px;
+  --font-size-small: 14px;
+  --font-size-tiny: 12px;
+}
+
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+
+@media screen and (min-width: $bp-tablet) {
+  :root {
+    --font-size-h2: 64px;
+  }
+}
+
+@media screen and (min-width: $bp-desktop) {
+  :root {
+    --font-size-hero: 140px;
+  }
+}

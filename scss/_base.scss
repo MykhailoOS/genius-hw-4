@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  &::before,
+  &::after {
+    box-sizing: inherit;
+  }
+}
+
+.container {
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+  max-width: 1288px;
+  margin: 0 auto;
+
+  @media screen and (min-width: $bp-desktop) {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--roboto);
+  font-size: var(--font-size-base);
+  color: var(--dark-blue);
+}
+
+a {
+  color: var(--dark-blue);
+  text-decoration: none;
+  transition: color 0.2s, text-decoration 0.2s;
+
+  &:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+  }
+}
+
+li {
+  list-style: none;
+}
+
+section {
+  overflow: hidden;
+}
+
+.icon {
+  display: block;
+  transition: fill 0.2s;
+}
+
+.why_title,
+.advantages_title,
+.procedures_title,
+.contacts_title,
+.modal_descr {
+  span {
+    color: var(--primary-color);
+  }
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.desktop-br {
+  display: none;
+
+  @media screen and (min-width: $bp-desktop) {
+    display: inline;
+  }
+}

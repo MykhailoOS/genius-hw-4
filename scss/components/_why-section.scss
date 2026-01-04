@@ -1,0 +1,124 @@
+.why {
+  &_section {
+    flex-basis: 100%;
+    padding-top: 40px;
+  }
+
+  &_group {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    @media screen and (min-width: $bp-tablet) {
+      flex-direction: row;
+    }
+  }
+
+  &_info {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    margin-top: 24px;
+
+    @media screen and (min-width: $bp-tablet) {
+      width: 709px;
+      margin-top: 40px;
+    }
+  }
+
+  &_title {
+    max-width: 530px;
+    text-align: left;
+  }
+
+  &_images {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    flex-basis: 50%;
+
+    .why_image:nth-child(2) {
+      align-self: flex-end;
+    }
+
+    @media screen and (max-width: $bp-tablet) {
+      display: none;
+    }
+  }
+
+  &_image {
+    position: relative;
+
+    img {
+      border-radius: 50%;
+
+      &:not([alt="star-element"]):not([alt="star-big-element"]) {
+        box-shadow: 0px 4px 4px rgba(168, 198, 245, 0.2);
+      }
+
+      &[alt="star-element"],
+      &[alt="star-big-element"] {
+        position: absolute;
+        border-radius: 0;
+      }
+    }
+
+    &_offset {
+      margin-left: 172px;
+
+      @media screen and (min-width: $bp-tablet) and (max-width: $bp-desktop) {
+        margin-left: 0;
+      }
+    }
+
+    &:nth-child(1) {
+      img:nth-child(1) {
+        top: 40px;
+        right: -140px;
+        width: 64px;
+        height: 64px;
+        animation: rotate-scale 3s ease-in-out infinite;
+      }
+
+      img:nth-child(2) {
+        bottom: 0;
+        right: -140px;
+        width: 16px;
+        height: 16px;
+        animation: rotate-scale 4s ease-in-out infinite 0.5s;
+      }
+
+      img:nth-child(3) {
+        position: relative;
+      }
+    }
+
+    &:nth-child(2) {
+      img:nth-child(1) {
+        top: -40px;
+        left: -60px;
+        width: 64px;
+        height: 64px;
+        animation: rotate-scale 3.5s ease-in-out infinite 1s;
+      }
+
+      img:nth-child(2) {
+        position: relative;
+      }
+    }
+  }
+}
+
+@keyframes rotate-scale {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}

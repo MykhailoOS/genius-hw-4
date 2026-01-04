@@ -1,0 +1,88 @@
+.mobile_menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--background);
+  z-index: 2000;
+
+  padding: 16px 20px;
+
+  transform: translateX(100%);
+  transition: transform 0.2s;
+
+  @media screen and (min-width: $bp-desktop) {
+    display: none;
+  }
+
+  &.is-open {
+    transform: translateX(0);
+  }
+
+  &_header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  &_close {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+      width: 100%;
+      height: 100%;
+      stroke: var(--dark-blue);
+      fill: none;
+    }
+  }
+
+  &_nav {
+    margin-top: 32px;
+  }
+
+  &_list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &_link {
+    display: inline-block;
+    font-size: var(--font-size-large);
+    font-weight: 600;
+    color: var(--dark-blue);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--primary-color);
+      text-decoration: none;
+    }
+  }
+
+  &_socials {
+    margin-top: 32px;
+
+    .socials {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .icon {
+      fill: var(--dark-blue);
+    }
+  }
+}
+
+body.is-scroll-disabled {
+  overflow: hidden;
+}

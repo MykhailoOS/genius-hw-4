@@ -1,0 +1,148 @@
+.procedures {
+  &_section {
+    padding: 40px 0;
+  }
+
+  &_title {
+    text-align: center;
+  }
+
+  &_slider {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 24px;
+
+    @media screen and (max-width: ($bp-tablet - 1px)) {
+      justify-content: center;
+      gap: 0;
+    }
+
+    @media screen and (min-width: $bp-tablet) {
+      margin-top: 48px;
+    }
+  }
+
+  &_list_button {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid var(--dark-blue);
+    background: transparent;
+    color: var(--dark-blue);
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+
+    .icon {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    &:not(.swiper-button-disabled) {
+      background: var(--primary-color);
+      border-color: var(--background);
+      color: var(--background);
+    }
+
+    &.swiper-button-disabled {
+      pointer-events: none;
+      cursor: default;
+    }
+
+    @media screen and (max-width: ($bp-tablet - 1px)) {
+      display: none;
+    }
+  }
+
+  &_list_button_next {
+    .icon {
+      transform: rotate(180deg);
+    }
+  }
+
+  &_list {
+    width: 100%;
+    min-width: 0;
+    margin-top: 0;
+
+    .swiper-wrapper {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .swiper-slide {
+      height: auto;
+    }
+  }
+
+  &_card {
+    position: relative;
+    width: 100%;
+    border-radius: 4px 120px 4px 120px;
+    overflow: hidden;
+    background: var(--blue);
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(180deg, rgba(1, 28, 68, 0.0) 40%, rgba(1, 28, 68, 0.65) 85%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    &_text {
+      position: absolute;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      font-size: var(--font-size-large);
+      color: var(--white);
+      text-align: center;
+      padding-bottom: 32px;
+      z-index: 2;
+    }
+  }
+
+  &_pagination {
+    position: static;
+    left: auto;
+    right: auto;
+    top: auto;
+    bottom: auto;
+
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 32px;
+
+    .swiper-pagination-bullet {
+      width: 11px;
+      height: 11px;
+      margin: 0;
+      opacity: 1;
+      background-color: var(--gray);
+    }
+
+    .swiper-pagination-bullet-active {
+      background-color: var(--primary-color);
+    }
+  }
+}

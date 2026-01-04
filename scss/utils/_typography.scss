@@ -1,0 +1,52 @@
+// ============================================
+// Typography
+// ============================================
+
+// Headings
+// --------------------------------------------
+h1 {
+  font-family: var(--play);
+  font-size: var(--font-size-hero);
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1;
+}
+
+h2 {
+  font-family: var(--play);
+  font-size: var(--font-size-h2);
+  font-weight: 700;
+  color: var(--dark-blue);
+  text-align: center;
+}
+
+// Paragraph
+// --------------------------------------------
+p {
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+// Text utilities
+// --------------------------------------------
+.subtitle {
+  font-size: var(--font-size-medium);
+  color: var(--blue);
+}
+
+.text_small {
+  font-size: var(--font-size-tiny);
+  color: var(--gray);
+}
+
+.why_text_large {
+  font-size: var(--font-size-large);
+  line-height: 1.5;
+  color: var(--blue);
+}
+
+.card_title {
+  font-size: var(--font-size-medium);
+  font-weight: 600;
+  color: var(--dark-blue);
+}
