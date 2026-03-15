@@ -223,8 +223,6 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-left: 48px;
-  padding-right: 48px;
 }
 
 .header_list {
@@ -900,6 +898,12 @@ body.is-scroll-disabled {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  position: relative;
+}
+@media screen and (max-width: 1024px) {
+  .footer {
+    overflow: hidden;
+  }
 }
 .footer a {
   font-size: var(--font-size-regular);
@@ -909,6 +913,19 @@ body.is-scroll-disabled {
 }
 .footer a:hover {
   color: var(--yellow);
+}
+.footer_items {
+  display: none;
+}
+@media screen and (min-width: 1024px) {
+  .footer_items {
+    display: block;
+    position: absolute;
+    right: 0;
+    bottom: -50px;
+    width: 278px;
+    height: 213px;
+  }
 }
 .footer_group {
   display: flex;
@@ -1118,7 +1135,8 @@ body.is-scroll-disabled {
   align-items: center;
   gap: 32px;
   padding: 0;
-  width: 310px;
+  width: 100%;
+  max-width: 310px;
   margin: 0 auto;
 }
 .modal-content form {
@@ -1202,5 +1220,3 @@ body.is-scroll-disabled {
 .modal_privacy_span:hover {
   color: var(--white);
 }
-
-/*# sourceMappingURL=main.css.map */

@@ -19,8 +19,6 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-left: 48px;
-    padding-right: 48px;
   }
 }
 
@@ -60,7 +58,6 @@ header {
   @media screen and (max-width: $bp-desktop) {
     display: none;
   }
-
 }
 .header_burger {
   display: none;

@@ -4,14 +4,17 @@
     if (!swiperEl || typeof Swiper === 'undefined') return;
 
     const slider = swiperEl.closest('.procedures_slider');
-    const prevButton = slider?.querySelector('.procedures_list_button_prev') ?? null;
-    const nextButton = slider?.querySelector('.procedures_list_button_next') ?? null;
-    const paginationEl = swiperEl
-      .closest('.procedures_section')
-      ?.querySelector('.procedures_pagination') ?? null;
+    const prevButton =
+      slider?.querySelector('.procedures_list_button_prev') ?? null;
+    const nextButton =
+      slider?.querySelector('.procedures_list_button_next') ?? null;
+    const paginationEl =
+      swiperEl
+        .closest('.procedures_section')
+        ?.querySelector('.procedures_pagination') ?? null;
 
     new Swiper(swiperEl, {
-      loop: false,
+      loop: true,
       slidesPerView: 1,
       spaceBetween: 20,
       watchOverflow: true,

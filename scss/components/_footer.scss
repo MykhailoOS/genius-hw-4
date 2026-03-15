@@ -1,10 +1,15 @@
 .footer {
   padding: 56px 0;
   background-color: var(--dark-blue);
-  background-image: url("../images/shape.png");
+  background-image: url('../images/shape.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  position: relative;
+
+  @media screen and (max-width: $bp-desktop) {
+    overflow: hidden;
+  }
 
   a {
     font-size: var(--font-size-regular);
@@ -14,6 +19,19 @@
 
     &:hover {
       color: var(--yellow);
+    }
+  }
+
+  &_items {
+    display: none;
+
+    @media screen and (min-width: $bp-desktop) {
+      display: block;
+      position: absolute;
+      right: 0;
+      bottom: -50px;
+      width: 278px;
+      height: 213px;
     }
   }
 
