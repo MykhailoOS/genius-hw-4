@@ -563,12 +563,18 @@ body.is-scroll-disabled {
   }
 }
 .advantages_section {
-  padding: 40px 0;
+  padding: 48px 0 48px;
   position: relative;
   z-index: 1;
 }
+@media screen and (min-width: 768px) {
+  .advantages_section {
+    padding: 120px 0 48px;
+  }
+}
 @media screen and (min-width: 1024px) {
   .advantages_section {
+    padding: 200px 0 48px;
     z-index: 1;
   }
 }
@@ -650,9 +656,14 @@ body.is-scroll-disabled {
   z-index: -1;
   pointer-events: none;
 }
+@media screen and (min-width: 1024px) {
+  .advantages_wave::before {
+    background-size: 100% 1550px;
+  }
+}
 
 .procedures_section {
-  padding: 40px 0;
+  padding: 48px 0;
 }
 .procedures_title {
   text-align: center;
@@ -899,11 +910,7 @@ body.is-scroll-disabled {
   background-size: cover;
   background-position: center;
   position: relative;
-}
-@media screen and (max-width: 1024px) {
-  .footer {
-    overflow: hidden;
-  }
+  overflow: hidden;
 }
 .footer a {
   font-size: var(--font-size-regular);
@@ -966,6 +973,14 @@ body.is-scroll-disabled {
 }
 .footer_nav_li {
   color: var(--background);
+}
+.footer_nav_contacts {
+  gap: 0;
+}
+@media screen and (min-width: 1024px) {
+  .footer_nav_contacts {
+    gap: 16px;
+  }
 }
 .footer_contact {
   font-size: var(--font-size-regular);
@@ -1220,3 +1235,5 @@ body.is-scroll-disabled {
 .modal_privacy_span:hover {
   color: var(--white);
 }
+
+/*# sourceMappingURL=main.css.map */

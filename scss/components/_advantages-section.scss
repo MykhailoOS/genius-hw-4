@@ -1,10 +1,15 @@
 .advantages {
   &_section {
-    padding: 40px 0;
+    padding: 48px 0 48px;
     position: relative;
     z-index: 1;
 
+    @media screen and (min-width: $bp-tablet) {
+      padding: 120px 0 48px;
+    }
+
     @media screen and (min-width: $bp-desktop) {
+      padding: 200px 0 48px;
       z-index: 1;
     }
   }
@@ -73,18 +78,22 @@
   overflow: visible;
 
   &::before {
-    content: "";
+    content: '';
     position: absolute;
     top: 0;
     bottom: 0;
     left: 50%;
     transform: translateX(-50%);
     width: 100vw;
-    background-image: url("../images/background.png");
+    background-image: url('../images/background.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: top center;
     z-index: -1;
     pointer-events: none;
+
+    @media screen and (min-width: $bp-desktop) {
+      background-size: 100% 1550px;
+    }
   }
 }

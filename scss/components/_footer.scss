@@ -6,10 +6,7 @@
   background-size: cover;
   background-position: center;
   position: relative;
-
-  @media screen and (max-width: $bp-desktop) {
-    overflow: hidden;
-  }
+  overflow: hidden;
 
   a {
     font-size: var(--font-size-regular);
@@ -73,6 +70,14 @@
 
     &_li {
       color: var(--background);
+    }
+
+    &_contacts {
+      gap: 0;
+
+      @media screen and (min-width: $bp-desktop) {
+        gap: 16px;
+      }
     }
   }
 
